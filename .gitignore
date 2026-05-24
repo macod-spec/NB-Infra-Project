@@ -1,0 +1,11 @@
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/*.tfvars
+terraform/*.tfvars.json
+*.pem
+*.key
+*.env
+.DS_Store
+.vscode/
